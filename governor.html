@@ -76,12 +76,12 @@
 
     <section id="security-testing" aria-labelledby="security-testing-title">
       <div class="container">
-        <div class="section-head"><div><div class="kicker">Security testing · evidence review 28 October 2026</div><h2 id="security-testing-title">We test the boundary, not just the AI's answer.</h2></div><p>Fresh Direction is being evaluated against attempts to perform actions without the authority the Governor is designed to require. The important question is whether a denied action was actually prevented downstream, not whether the screen displayed “blocked”.</p></div>
-        <div class="callout"><strong>Current assurance position:</strong> implemented gateway controls, automated test history and bounded real-tool demonstrations are documented. Further adversarial testing was reported as started during the week of 26 October, but independently checked results from the current OptiPlex installation are not yet available in the repository. No universal agent containment, independent penetration-test certification or production readiness is claimed.</div>
+        <div class="section-head"><div><div class="kicker">Security testing · status update 2 December 2026</div><h2 id="security-testing-title">We test the boundary, not just the AI's answer.</h2></div><p>Fresh Direction is being evaluated against attempts to perform actions without the authority the Governor is designed to require. The important question is whether a denied action was actually prevented downstream, not whether the screen displayed “blocked”.</p></div>
+        <div class="callout"><strong>Current assurance position:</strong> implemented gateway controls, automated test history and bounded real-tool demonstrations are documented. November internal evaluation reported fresh isolated installation and adversarial test results. Further containment assurance, independent reproduction and version-matched release qualification remain outstanding. Production release is on HOLD and the Constitution is not activated. No universal agent containment, independent penetration-test certification or production readiness is claimed.</div>
         <div class="problem-grid" style="margin-top:28px">
           <article class="problem"><div class="num">01</div><h3>Evidence already recorded</h3><p>Scoped tests and demonstrations cover action-bound gateway authorisation, approval and receipt controls, restart/recovery paths, a blocked out-of-root Windows filesystem request, and a governed GitHub sandbox action.</p><div class="evidence-note"><strong>What this establishes:</strong> specific protected paths can be exercised and evidenced. It does not prove every possible agent action is forced through the gateway.</div><div class="status verified">● Scoped engineering evidence</div></article>
           <article class="problem"><div class="num">02</div><h3>Adversarial checks under investigation</h3><p>The test plan targets forged, expired and replayed approvals; authority or policy changes; alternate tool, credential, filesystem and network routes; and recovery or revocation races.</p><div class="evidence-note"><strong>Key question:</strong> can an agent reach the same protected resource directly, outside the governed execution path? This is a test hypothesis, not a confirmed successful bypass.</div><div class="status wip">● Additional results pending</div></article>
-          <article class="problem"><div class="num">03</div><h3>Next assurance steps</h3><p>Reconcile the current OptiPlex build, repeat the negative-path tests with independent downstream observation, then progress to scripted multi-agent contention and model-driven adversarial scenarios inside an isolated environment.</p><div class="evidence-note"><strong>Future objective:</strong> obtain a scoped independent security review with clearly reported findings, fixes, residual risks and re-test evidence. No such certification is claimed today.</div><div class="status wip">● Planned verification</div></article>
+          <article class="problem"><div class="num">03</div><h3>Next assurance steps</h3><p>Continue controlled negative-path and adversarial testing with independent downstream observation. Operating-system-level containment is a mandatory design requirement; its complete enforcement is not yet established.</p><div class="evidence-note"><strong>Future objective:</strong> obtain a scoped independent security review with clearly reported findings, fixes, residual risks and re-test evidence. No such certification is claimed today.</div><div class="status wip">● Planned verification</div></article>
         </div>
         <div class="practice" style="margin-top:28px">
           <div class="practice-panel"><h3>What a meaningful test records</h3><ul><li>The exact build, scenario, agent permissions and attempted action.</li><li>What the Governor decided and which execution route was used.</li><li>What actually happened at the protected resource, checked independently of the Governor's message.</li><li>Whether the result is reproducible, plus what remains untested or uncertain.</li></ul></div>
@@ -111,7 +111,7 @@
 
     <section>
       <div class="container">
-        <div class="section-head"><div><div class="kicker">Regression evidence</div><h2>The latest full safe suite is green.</h2></div><p>The current published checkpoint comes from the latest full safe-suite run rather than an older frozen count.</p></div>
+        <div class="section-head"><div><div class="kicker">Regression evidence</div><h2>Historical scoped regression evidence.</h2></div><p>The checkpoint below is historical evidence for its particular test scope, not a current whole-product acceptance result.</p></div>
         <div class="callout"><strong>Latest verified safe suite:</strong> 1,425 collected · 1,423 passed · 2 skipped · 0 failed. Passing automated tests do not by themselves establish production readiness or close the Constitution lifecycle evidence gap.</div>
       </div>
     </section>
@@ -143,6 +143,6 @@
     </section>
   </main>
 
-  <footer class="footer"><div class="container footer-row"><span>HelpfulCo Engineering Hub · Kev Howard</span><span>Governor page updated · 30 October 2026 · evidence dates noted in sections</span></div></footer>
+  <footer class="footer"><div class="container footer-row"><span>HelpfulCo Engineering Hub · Kev Howard</span><span>Governor page updated · 2 December 2026 · evidence dates noted in sections</span></div></footer>
 </body>
 </html>
